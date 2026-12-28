@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 18th Birthday, Raven!</title>
+<style>
+:root{--ink:#fff8fb;--pink:#ffb8d2;--lav:#c8b6ff;--gold:#ffe4a3}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{min-height:100vh;overflow-x:hidden;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 15% 20%,#56335f 0,transparent 32%),radial-gradient(circle at 85% 75%,#35406c 0,transparent 34%),linear-gradient(135deg,#100d24,#21152f 55%,#10182d);display:grid;place-items:center;padding:28px 16px}
+.stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 2.4s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.15;transform:scale(.55)}}
+.card{position:relative;width:min(760px,100%);padding:clamp(28px,6vw,58px);text-align:center;border:1px solid #ffffff2b;border-radius:28px;background:linear-gradient(145deg,#ffffff13,#ffffff08);box-shadow:0 24px 90px #0008,inset 0 1px #ffffff25;backdrop-filter:blur(12px);animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font:600 11px/1.5 Arial,sans-serif}
+h1{margin:16px 0 8px;font-size:clamp(42px,9vw,76px);line-height:1;font-weight:normal}
+h1 span{background:linear-gradient(90deg,#ffe5ae,#ffb8d2,#cdbbff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.age{color:#f8d7e8;font:italic clamp(19px,3vw,25px) Georgia,serif}
+.divider{width:100px;height:1px;margin:27px auto;background:linear-gradient(90deg,transparent,#ffe4a3,transparent)}
+.message{max-width:540px;margin:0 auto;color:#f6eaf4;font:17px/1.85 Arial,sans-serif}.message strong{color:#ffe4b8}
+.cake-wrap{margin:28px auto 18px;height:145px;display:flex;align-items:end;justify-content:center}
+.cake{position:relative;width:154px;height:82px;border-radius:12px 12px 18px 18px;background:linear-gradient(#ffd5df 0 18%,#b96b9b 18% 28%,#f6b7cf 28% 100%);box-shadow:0 12px 22px #0004}
+.cake:before{content:"";position:absolute;left:0;right:0;top:-12px;height:25px;border-radius:50%;background:#fff0f4;box-shadow:inset 0 -5px #f2bfd1}
+.cake:after{content:"";position:absolute;left:18px;right:18px;bottom:17px;height:5px;border-radius:9px;background:#ffe9b8aa}
+.candle{position:absolute;z-index:2;left:50%;top:-54px;transform:translateX(-50%);width:8px;height:42px;border-radius:3px;background:repeating-linear-gradient(135deg,#fff 0 5px,#c7b5ff 5px 10px)}
+.flame{position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:15px;height:22px;border-radius:80% 15% 80% 15%;background:linear-gradient(#fff6b1,#ff9c4d);box-shadow:0 0 18px 7px #ffc36a77;animation:flicker .8s infinite alternate}
+@keyframes flicker{to{transform:translateX(-50%) rotate(8deg) scale(.88)}}
+.tiny{margin-top:20px;color:#cfc3dc;font:12px/1.6 Arial,sans-serif;letter-spacing:.04em}
+button{margin-top:24px;padding:13px 22px;border:1px solid #ffffff4a;border-radius:999px;background:#ffffff16;color:white;font:600 13px Arial,sans-serif;cursor:pointer;transition:.2s}
+button:hover{background:#ffffff28;transform:translateY(-2px)}
+.burst{position:fixed;top:-12px;width:8px;height:13px;border-radius:2px;animation:fall 3.8s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+.signature{margin-top:22px;color:#f4c9db;font-style:italic;font-size:19px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<main class="card">
+<div class="eyebrow">A little celebration for you</div>
+<h1>Happy Birthday,<br><span>Raven!</span></h1>
+<div class="age">Chapter 18 begins ✨</div>
+<div class="divider"></div>
+<p class="message">Hope this year brings you <strong>good people, unexpected happiness,</strong> lots of laughter, and countless little moments worth remembering. Keep being your wonderfully chaotic self, keep chasing the things you love, and never forget how much you deserve a beautiful year ahead.<br><br>Have the loveliest 18th birthday. Make it a memorable one! ♡</p>
+<div class="cake-wrap" aria-label="An animated birthday cake"><div class="cake"><div class="candle"><div class="flame"></div></div></div></div>
+<div class="tiny">Make a wish. The next chapter is yours.</div>
+<button type="button" id="celebrate">A little more birthday magic ✨</button>
+<div class="signature">— from your favourite source of random nonsense</div>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.2+Math.random()*.65;stars.appendChild(s)}
+function celebrate(){const colors=['#ffd98e','#ffb8d2','#c8b6ff','#ffffff','#a9e6dc'];for(let i=0;i<85;i++){const p=document.createElement('i');p.className='burst';p.style.left=Math.random()*100+'vw';p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.animationDelay=Math.random()*.9+'s';p.style.animationDuration=2.7+Math.random()*2+'s';p.style.transform='rotate('+Math.random()*360+'deg)';document.body.appendChild(p);setTimeout(()=>p.remove(),5500)}}
+document.getElementById('celebrate').addEventListener('click',celebrate);setTimeout(celebrate,700);
+</script>
+</body>
+</html>
