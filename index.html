@@ -43,6 +43,33 @@ button.primary{background:linear-gradient(110deg,#f08bb5,#4a9c79);border:0;color
 .dot{width:7px;height:7px;border:0;padding:0;border-radius:50%;background:#ffffff45}
 .dot.on{background:var(--pink);box-shadow:0 0 9px var(--pink)}
 .hint{font:11px Arial,sans-serif;color:#d9cde1;margin-top:9px}
+
+/* MAXIMALIST SCRAPBOOK OVERRIDE */
+body{background:radial-gradient(ellipse at 12% 12%,#4b9a70 0,transparent 34%),radial-gradient(ellipse at 88% 16%,#c45f91 0,transparent 31%),radial-gradient(ellipse at 80% 88%,#75446f 0,transparent 38%),radial-gradient(ellipse at 15% 88%,#286d57 0,transparent 34%),linear-gradient(135deg,#061b17,#174637 48%,#29182d)}
+body:after{content:"✿      ✧       ❀       ✧       ✿      ✧       ❀       ✧       ✿";position:fixed;left:-5%;right:-5%;top:7%;text-align:center;font-size:clamp(22px,4vw,48px);letter-spacing:clamp(8px,2vw,28px);color:#ffc5df55;white-space:nowrap;pointer-events:none;transform:rotate(-5deg);text-shadow:0 0 25px #ff9ecb55}
+.app{padding-top:30px;padding-bottom:32px}
+.top{border:2px solid #ffc5df99;background:linear-gradient(90deg,#f6a8ce33,#b9f5d033,#f6a8ce33);box-shadow:0 0 0 5px #b9f5d01c,0 8px 28px #0004}
+.deck{width:min(940px,100%);height:min(680px,76svh);min-height:440px}
+.slide{border:3px solid #f7b7d5;background:linear-gradient(135deg,#173e32ed 0%,#3b2846ed 50%,#174637ed 100%);box-shadow:0 0 0 5px #b9f5d055,0 0 0 10px #f7b7d522,0 24px 80px #0009,inset 0 0 70px #ffc4df18;border-radius:34px;overflow:hidden}
+.slide:before{inset:13px;border:2px dashed #f7c8df99;border-radius:23px;box-shadow:inset 0 0 45px #ffc0df20}
+.slide:after{content:"✿  ✧  ♡";right:24px;top:17px;font-size:clamp(19px,3vw,28px);letter-spacing:5px;color:#ffd0e8;text-shadow:0 0 14px #ff9ecb}
+.slide .kicker{background:linear-gradient(90deg,#f3a9ca44,#a8e8c344);border:1px solid #f8c8df;box-shadow:0 0 0 4px #ffffff0b,0 0 25px #f6a8ce33;color:#d0ffdf;font-size:12px;letter-spacing:3px}
+.slide h1{font-size:clamp(39px,8vw,84px);text-shadow:3px 4px 0 #743d59,0 0 35px #ff9ecb88}
+.slide h2{font-size:clamp(30px,5.5vw,54px);text-shadow:2px 3px 0 #743d59,0 0 24px #ff9ecb66}
+.slide h2:after{content:"✧  ❀  ✧  ♡  ✧";font-size:18px;letter-spacing:8px;color:#ffb8d2;text-shadow:0 0 15px #ff9ecb}
+.slide p{background:#ffffff0b;border:1px solid #ffffff20;border-radius:18px;padding:14px 18px;box-shadow:inset 0 0 25px #ffffff08}
+.slide .note{display:inline-block;margin-top:18px;padding:9px 16px;border:1px solid #f6b8d6;border-radius:999px;background:#f6a8ce22;color:#ffe0ed;letter-spacing:.5px}
+.photo{border:3px solid #ffd1e7;outline:2px dashed #b9f5d0;outline-offset:7px;border-radius:23px;background:linear-gradient(135deg,#b9f5d044,#ffb8d244,#b9f5d033);box-shadow:0 0 0 11px #ffffff0b,0 14px 35px #0006,inset 0 0 35px #fff2}
+.photo:before,.photo:after{font-size:27px;color:#fff0f7;text-shadow:0 2px 8px #24142c}
+.controls{border:1px solid #ffd0e477;background:linear-gradient(90deg,#f6a8ce22,#b9f5d022);box-shadow:0 8px 30px #0004}
+button{border:1px solid #ffd0e499;background:linear-gradient(135deg,#ffffff20,#ffffff08);box-shadow:0 4px 14px #0002}
+button.primary{background:linear-gradient(110deg,#ffacd0,#c9f5d8);box-shadow:0 5px 20px #f6a8ce44;color:#173629}
+.dots{padding:8px 12px;border:1px solid #ffd0e444;border-radius:999px;background:#ffffff0b}
+.dot{width:8px;height:8px}
+.dot.on{transform:scale(1.45);background:#ffd1e7;box-shadow:0 0 12px #ffb8d2}
+.hint{padding:5px 12px;border-radius:999px;background:#ffffff0b}
+@media(max-width:600px){.deck{height:70svh;min-height:410px}.slide{border-radius:25px}.slide:before{inset:9px;border-radius:17px}.slide p{padding:11px 12px}.photo{outline-offset:4px}}
+
 @media(max-width:600px){.app{padding:14px 12px}.deck{height:69svh;min-height:410px}.slide{border-radius:20px;padding:22px 17px}.top{letter-spacing:1px;font-size:10px}.controls{gap:8px;margin-top:13px}button{padding:11px 15px;font-size:13px}.dots{max-width:260px}.photo{height:min(220px,28svh)}}
 @media(max-height:700px){.app{justify-content:flex-start}.deck{height:68svh;min-height:360px}.slide{padding:18px}.kicker{margin-bottom:10px}h1{margin-bottom:12px}h2{margin-bottom:10px}p{line-height:1.45}.photo{min-height:110px;margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
