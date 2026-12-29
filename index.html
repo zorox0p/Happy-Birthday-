@@ -3,80 +3,91 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>18 Little Moments for Raven 💜</title>
+<meta name="theme-color" content="#071c19">
+<title>Happy 18th Birthday, Raven ✨</title>
 <style>
-:root{--ink:#fff8fb;--muted:#e8f5e9;--pink:#ffb8d2;--violet:#9ee2bd}
+:root{--bg:#071c19;--pink:#ffb8d2;--pink2:#ffd8e8;--mint:#b9f5d0;--ink:#fff8fb;--muted:#d8e7df}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 18% 12%,#245b49 0,transparent 38%),radial-gradient(ellipse at 82% 82%,#743d59 0,transparent 40%),linear-gradient(135deg,#071c19,#153c32 52%,#25172c);overflow:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffc4dc 1px,transparent 1.5px),radial-gradient(#b9f5d0 1px,transparent 1.5px);background-size:83px 83px,137px 137px,191px 191px;background-position:0 0,30px 50px,70px 20px;opacity:.35;animation:twinkle 5s ease-in-out infinite alternate}
-@keyframes twinkle{from{opacity:.17}to{opacity:.5}}
-#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+body{margin:0;min-height:100svh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 15% 12%,#245b49 0,transparent 38%),radial-gradient(ellipse at 85% 85%,#743d59 0,transparent 40%),linear-gradient(135deg,#071c19,#153c32 52%,#25172c);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffc4dc 1px,transparent 1.5px),radial-gradient(#b9f5d0 1px,transparent 1.5px);background-size:83px 83px,137px 137px,191px 191px;background-position:0 0,30px 50px,70px 20px;opacity:.32;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.16}to{opacity:.48}}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
 .petal{position:absolute;top:-30px;color:#ffc7e6;opacity:.7;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:.05}}
-.app{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px}
-.top{width:min(900px,100%);display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;color:#e8d8f5;font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
-.track{height:4px;background:#ffffff20;border-radius:10px;overflow:hidden;flex:1;margin:0 16px}
-#bar{height:100%;width:5.55%;background:linear-gradient(90deg,#ffadd8,#c8a9ff);transition:width .45s}
-.deck{width:min(900px,100%);height:min(650px,75vh);min-height:440px;position:relative}
-.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(22px,5vw,65px);border:1px solid #ffd0e455;border-radius:28px;background:linear-gradient(145deg,#d9ffe019,#ffc4dc10);box-shadow:0 25px 80px #05020c88;backdrop-filter:blur(12px);opacity:0;transform:translateX(35px) scale(.98);pointer-events:none;transition:opacity .55s,transform .55s}
-.slide.active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
-.kicker{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#baf1d0;margin-bottom:20px}
+@keyframes fall{to{transform:translateY(110svh) rotate(500deg);opacity:.04}}
+.app{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 16px}
+.top{width:min(900px,100%);display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;color:#e8d8f5;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.track{height:4px;background:#ffffff25;border-radius:10px;overflow:hidden;flex:1;margin:0 8px}
+#bar{height:100%;width:5.55%;background:linear-gradient(90deg,var(--pink),var(--mint));transition:width .45s}
+.deck{width:min(900px,100%);height:min(650px,74svh);min-height:430px;position:relative}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(22px,5vw,65px);border:1px solid #ffd0e455;border-radius:28px;background:linear-gradient(145deg,#d9ffe019,#ffc4dc12);box-shadow:0 25px 80px #05020c88;backdrop-filter:blur(12px);opacity:0;transform:translateY(14px) scale(.985);pointer-events:none;visibility:hidden;transition:opacity .48s ease,transform .48s ease,visibility .48s}
+.slide.active{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;visibility:visible}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--mint);margin-bottom:18px}
 h1{font-size:clamp(35px,7vw,76px);line-height:1.05;font-weight:normal;margin:0 0 22px;text-shadow:0 0 30px #ffb8d255}
-h2{font-size:clamp(27px,5vw,48px);font-weight:normal;margin:0 0 20px}
-p{font-size:clamp(16px,2.1vw,21px);line-height:1.7;color:#eee2f6;max-width:650px;margin:0 auto}
-.accent{color:#ffb8d2}
-.photo{width:min(390px,75vw);height:min(260px,34vh);min-height:150px;border:1px dashed #f2c5ed88;border-radius:18px;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:linear-gradient(135deg,#b9f5d018,#ffb8d218);overflow:hidden;color:#ead8f4;font:14px Arial,sans-serif}
-.photo img{width:100%;height:100%;object-fit:cover}
+h2{font-size:clamp(27px,5vw,48px);font-weight:normal;margin:0 0 18px}
+p{font-size:clamp(16px,2.1vw,21px);line-height:1.65;color:#f0e7f2;max-width:650px;margin:0 auto}
+.accent{color:var(--pink)}
+.photo{width:min(390px,78vw);height:min(255px,31svh);min-height:145px;border:1px dashed #f2c5ed99;border-radius:18px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;background:linear-gradient(135deg,#b9f5d018,#ffb8d218);overflow:hidden;color:#ead8f4;font:13px Arial,sans-serif;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .photo .symbol{font-size:35px}
-.note{font:12px Arial,sans-serif;color:#cdbbdf;margin-top:14px}
-.controls{display:flex;align-items:center;gap:18px;margin-top:18px}
-button{border:1px solid #ffffff45;border-radius:999px;padding:12px 21px;color:white;background:#ffffff15;font:14px Arial,sans-serif;cursor:pointer;transition:.2s}
-button:hover{background:#ffffff2a;transform:translateY(-2px)}
-button.primary{background:linear-gradient(110deg,#f08bb5,#4a9c79);border:0}
-#count{font:13px Arial,sans-serif;color:#e6d8f0;min-width:55px;text-align:center}
-.dots{display:flex;gap:5px;justify-content:center;margin-top:14px;flex-wrap:wrap;max-width:300px}
-.dot{width:6px;height:6px;border-radius:50%;background:#ffffff40}
-.dot.on{background:#ffc2e1;box-shadow:0 0 8px #ffc2e1}
-@media(max-width:600px){.deck{height:68vh;min-height:420px}.slide{border-radius:20px;padding:24px 18px}.top{letter-spacing:1px}.controls{gap:9px}button{padding:11px 15px}}
+.photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.photo:focus-within{outline:2px solid var(--pink);outline-offset:3px}
+.note{font:12px Arial,sans-serif;color:#d7c8e4;margin-top:14px}
+.controls{display:flex;align-items:center;gap:14px;margin-top:16px}
+button{border:1px solid #ffffff50;border-radius:999px;padding:12px 21px;color:white;background:#ffffff17;font:14px Arial,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+button:hover{background:#ffffff30;transform:translateY(-2px)}
+button:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+button:disabled{opacity:.4;cursor:not-allowed;transform:none}
+button.primary{background:linear-gradient(110deg,#f08bb5,#4a9c79);border:0;color:#10231b;font-weight:bold}
+#count{font:13px Arial,sans-serif;color:#f0e3f4;min-width:58px;text-align:center}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:12px;flex-wrap:wrap;max-width:320px}
+.dot{width:7px;height:7px;border:0;padding:0;border-radius:50%;background:#ffffff45}
+.dot.on{background:var(--pink);box-shadow:0 0 9px var(--pink)}
+.hint{font:11px Arial,sans-serif;color:#d9cde1;margin-top:9px}
+@media(max-width:600px){.app{padding:14px 12px}.deck{height:69svh;min-height:410px}.slide{border-radius:20px;padding:22px 17px}.top{letter-spacing:1px;font-size:10px}.controls{gap:8px;margin-top:13px}button{padding:11px 15px;font-size:13px}.dots{max-width:260px}.photo{height:min(220px,28svh)}}
+@media(max-height:700px){.app{justify-content:flex-start}.deck{height:68svh;min-height:360px}.slide{padding:18px}.kicker{margin-bottom:10px}h1{margin-bottom:12px}h2{margin-bottom:10px}p{line-height:1.45}.photo{min-height:110px;margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div id="petals"></div>
+<div id="petals" aria-hidden="true"></div>
 <main class="app">
-  <div class="top"><span>For Raven</span><div class="track"><div id="bar"></div></div><span>18 slides</span></div>
-  <section class="deck" id="deck">
-    <article class="slide active"><div class="kicker">A little surprise</div><h1>Hey, Raven<span class="accent">...</span></h1><p>I made you a tiny something. So, take a breath, turn the page, and let the birthday chaos begin. ✨</p><div class="note">18 little slides, one birthday girl.</div></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Today is all about <span class="accent">you</span></h2><p>A whole new chapter begins today. I hope it brings you plenty of laughter, lovely surprises, and memories worth keeping.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>First, a photo moment 📸</h2><div class="photo"><span class="symbol">✿</span><span>PHOTO 01 — add a favourite picture</span></div><p>Every good story deserves a picture.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Stay wonderfully <span class="accent">you</span></h2><p>Your humour, your random moments, and the little things that make you you — I hope you never lose them.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>A little more colour 🌷</h2><div class="photo"><span class="symbol">🌸</span><span>PHOTO 02 — add a flower or memory</span></div><p>Some moments deserve their own little frame.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>May your days be kind</h2><p>May you find good people, new adventures, unexpected wins, and reasons to smile even on ordinary days.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Our little virtual world 🎮</h2><div class="photo"><span class="symbol">✧</span><span>PHOTO 03 — add a Genshin screenshot</span></div><p>Some adventures are better when they become memories.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Keep being curious</h2><p>Keep exploring, learning random things, trying new stuff, and collecting stories you will tell later.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>One for the laughs 😂</h2><div class="photo"><span class="symbol">☁</span><span>PHOTO 04 — add a funny screenshot</span></div><p>Because a little silliness makes everything better.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Big dreams, little steps</h2><p>You do not have to have everything figured out. Take your time, enjoy the ride, and let things unfold.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>A wish for your new chapter</h2><p>More peaceful days. More exciting plans. More beautiful places. And lots of moments that make you say, “that was actually amazing.”</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Another memory to keep 💜</h2><div class="photo"><span class="symbol">♡</span><span>PHOTO 05 — add another favourite</span></div><p>Saving a little space for the moments still to come.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Never underestimate yourself</h2><p>You are allowed to grow at your own pace, change your mind, start again, and be proud of every little progress.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>May the cake be huge 🎂</h2><p>May the candles be easy to blow out, the cake be delicious, and the birthday treats be absolutely worth it.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>One last picture</h2><div class="photo"><span class="symbol">✧</span><span>PHOTO 06 — add a final photo</span></div><p>A little snapshot for the birthday collection.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>18 looks like a new beginning</h2><p>Here is to new experiences, good surprises, and a year that gives you plenty of reasons to feel proud.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>Thank you for the memories</h2><p>Thanks for the laughs, the random chats, the game moments, and all the unexpected little memories along the way.</p></article>
-    <article class="slide"><div class="kicker">A little note</div><h2>And now, the birthday wish...</h2><p>May this year be gentle when it needs to be, exciting when you want it to be, and full of good things you never saw coming.</p></article>
-    <article class="slide"><div class="kicker">A little note · The finale</div><h1>Happy 18th<br><span class="accent">Birthday, Raven!</span> 🎂</h1><p>Keep shining, keep laughing, and keep being your wonderfully chaotic self.</p><div class="note">— from your most annoying stranger 💜</div></article>
+  <div class="top"><span>For Raven ✿</span><div class="track" aria-label="Slideshow progress"><div id="bar"></div></div><span>18 moments</span></div>
+  <section class="deck" id="deck" aria-live="polite">
+    <article class="slide active"><div class="kicker">A little surprise</div><h1>Hey, Raven<span class="accent">...</span></h1><p>I made you a little birthday something. Take your time, tap through, and let the tiny bit of birthday chaos begin. ✨</p><div class="note">18 little moments for your day.</div></article>
+    <article class="slide"><div class="kicker">A birthday note</div><h2>Today is all about <span class="accent">you</span></h2><p>I hope today brings you good surprises, lots of laughter, and at least one moment that makes you think, “okay, this day is pretty great.”</p></article>
+    <article class="slide"><div class="kicker">A photo moment</div><h2>First, a little snapshot 📸</h2><div class="photo"><span class="symbol">✿</span><span>Tap to add a photo</span><input type="file" accept="image/*" aria-label="Choose first photo" /></div><p>A tiny space for a memory worth keeping.</p></article>
+    <article class="slide"><div class="kicker">A little reminder</div><h2>Stay wonderfully <span class="accent">you</span></h2><p>Your humour, your random moments, and all the little things that make you you — keep those. They make life more interesting.</p></article>
+    <article class="slide"><div class="kicker">A little colour</div><h2>A little more colour 🌷</h2><div class="photo"><span class="symbol">🌸</span><span>Tap to add a photo</span><input type="file" accept="image/*" aria-label="Choose second photo" /></div><p>Because a good memory deserves a frame.</p></article>
+    <article class="slide"><div class="kicker">A wish for you</div><h2>May your days be kind</h2><p>I hope this year brings you kind people, exciting plans, peaceful days, and plenty of reasons to smile.</p></article>
+    <article class="slide"><div class="kicker">Our virtual world</div><h2>Game-time memories 🎮</h2><div class="photo"><span class="symbol">✧</span><span>Tap to add a game screenshot</span><input type="file" accept="image/*" aria-label="Choose game screenshot" /></div><p>Some of the funniest little adventures happen on a screen.</p></article>
+    <article class="slide"><div class="kicker">Keep exploring</div><h2>Stay curious</h2><p>Keep finding new things to enjoy, learning random stuff, and collecting stories that you'll laugh about later.</p></article>
+    <article class="slide"><div class="kicker">For the laughs</div><h2>One for the silly moments 😂</h2><div class="photo"><span class="symbol">☁</span><span>Tap to add a funny screenshot</span><input type="file" accept="image/*" aria-label="Choose funny screenshot" /></div><p>Life needs a little nonsense now and then.</p></article>
+    <article class="slide"><div class="kicker">No rush</div><h2>Big dreams, little steps</h2><p>You don't need to have everything figured out. Take your time, try things, change direction, and enjoy getting there.</p></article>
+    <article class="slide"><div class="kicker">A wish for the year</div><h2>More moments like these</h2><p>More peaceful days, new adventures, favourite songs on repeat, and moments that turn into stories you love telling.</p></article>
+    <article class="slide"><div class="kicker">Another memory</div><h2>A little memory to keep 💜</h2><div class="photo"><span class="symbol">♡</span><span>Tap to add a favourite photo</span><input type="file" accept="image/*" aria-label="Choose fifth photo" /></div><p>Saving a little space for the good times.</p></article>
+    <article class="slide"><div class="kicker">A reminder</div><h2>Give yourself credit</h2><p>Every small step counts. Be proud of your progress, even when it doesn't look huge from the outside.</p></article>
+    <article class="slide"><div class="kicker">Important birthday business</div><h2>May the cake be huge 🎂</h2><p>May the cake be delicious, the treats be plentiful, and nobody try to steal the best slice.</p></article>
+    <article class="slide"><div class="kicker">One last photo</div><h2>One more for the collection</h2><div class="photo"><span class="symbol">✧</span><span>Tap to add one last photo</span><input type="file" accept="image/*" aria-label="Choose sixth photo" /></div><p>A little snapshot for your birthday collection.</p></article>
+    <article class="slide"><div class="kicker">Chapter eighteen</div><h2>Here's to <span class="accent">18</span></h2><p>Here's to new experiences, good surprises, and a year that gives you plenty of reasons to feel proud of yourself.</p></article>
+    <article class="slide"><div class="kicker">A thank-you note</div><h2>Thanks for the memories</h2><p>Thanks for the random chats, game moments, laughs, and all the unexpected little memories along the way.</p></article>
+    <article class="slide"><div class="kicker">One more wish</div><h2>Make this year yours</h2><p>I hope it brings the right kind of surprises, plenty of fun, and lots of moments that feel completely your own.</p></article>
+    <article class="slide"><div class="kicker">The birthday finale</div><h1>Happy 18th<br><span class="accent">Birthday, Raven!</span> 🎂</h1><p>Keep laughing, keep exploring, and keep being your wonderfully chaotic self.</p><div class="note">— from your most annoying stranger 💜</div></article>
   </section>
-  <div class="controls"><button id="prev">← Back</button><span id="count">01 / 18</span><button class="primary" id="next">Next →</button></div>
-  <div class="dots" id="dots"></div>
+  <div class="controls"><button id="prev" type="button">← Back</button><span id="count">01 / 18</span><button class="primary" id="next" type="button">Next →</button></div>
+  <div class="dots" id="dots" aria-label="Choose a slide"></div>
+  <div class="hint">You can also swipe left or right ✨</div>
 </main>
 <script>
-const slides=[...document.querySelectorAll('.slide')], bar=document.getElementById('bar'),count=document.getElementById('count'),dots=document.getElementById('dots');
-let current=0;
-slides.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' on':'');dots.appendChild(d)});
-function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===current));count.textContent=String(current+1).padStart(2,'0')+' / 18';bar.style.width=((current+1)/18*100)+'%';document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===17?'Start again ↻':'Next →'}
-document.getElementById('prev').onclick=()=>show(current-1);
-document.getElementById('next').onclick=()=>show(current===17?0:current+1);
+const slides=[...document.querySelectorAll('.slide')],bar=document.getElementById('bar'),count=document.getElementById('count'),dots=document.getElementById('dots'),prev=document.getElementById('prev'),next=document.getElementById('next');
+let current=0,touchStartX=0;
+slides.forEach((_,i)=>{const d=document.createElement('button');d.type='button';d.className='dot'+(i===0?' on':'');d.setAttribute('aria-label','Go to slide '+(i+1));d.addEventListener('click',()=>show(i));dots.appendChild(d)});
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));[...dots.children].forEach((d,i)=>{d.classList.toggle('on',i===current);d.setAttribute('aria-current',i===current?'step':'false')});count.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');bar.style.width=((current+1)/slides.length*100)+'%';prev.disabled=current===0;next.textContent=current===slides.length-1?'Start again ↻':'Next →'}
+prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current===slides.length-1?0:current+1));
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
-for(let i=0;i<24;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✦','✧','★','✩'][i%4];p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*16)+'px';document.getElementById('petals').appendChild(p)}
+const deck=document.getElementById('deck');deck.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].screenX},{passive:true});deck.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchStartX;if(Math.abs(dx)>45)show(current+(dx<0?1:-1))},{passive:true});
+document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',()=>{const file=input.files&&input.files[0];if(!file)return;const box=input.closest('.photo');let img=box.querySelector('img');if(!img){img=document.createElement('img');img.alt='Selected memory';box.appendChild(img)}if(img.dataset.url)URL.revokeObjectURL(img.dataset.url);img.dataset.url=URL.createObjectURL(file);img.src=img.dataset.url;box.querySelectorAll('span').forEach(s=>s.style.display='none')}));
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){for(let i=0;i<24;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✦','✧','★','✩'][i%4];p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(9+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*16)+'px';document.getElementById('petals').appendChild(p)}}
+show(0);
 </script>
 </body>
 </html>
